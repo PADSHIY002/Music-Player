@@ -1,0 +1,385 @@
+/* обнуление */
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+/* шрифты */
+@import url('https://fonts.googleapis.com/css2?family=Istok+Web&family=Karla:ital@0;1&family=Kenia&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kenia&display=swap');
+
+/* общие св-ва */
+li{
+    list-style: none; 
+}
+
+p{
+    color: #ffffff;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: #ffffff;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255)
+}
+
+img{
+    display: block;
+    max-width: 100%;
+    min-height: 100%;
+}
+
+
+/* шапка */
+.header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 47px, 546px, 0px, 122px;
+    background-image: url(/images/desktop1/e660a5d64f03cb261de0cb6638e3199b86ee87ed.jpg);
+}
+
+.logo {
+    height: 80px;
+    width: 53px;
+    margin-top: 47px;
+    margin-left: 122px;
+    margin-right: 190px;
+}
+
+.header__nav {
+    margin-right: 546px;
+    margin-top: 27px;
+}
+
+.header__list {
+    position: fixed;
+    font-family: "Istok Web", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    display: flex;
+    gap: 100px;
+}
+
+.header__list a:hover{
+    color: rgb(209, 170, 41);
+    font-weight: 600;
+    transition: opacity 0.4s;
+}
+
+/* hero основная инфа */
+.hero__general {
+    background-image: url(/images/desktop1/e660a5d64f03cb261de0cb6638e3199b86ee87ed.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% auto;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    padding-top: 164px;
+    
+}
+
+
+
+.h1__general {
+    font-family: "Kenia", sans-serif;
+    font-weight: 400;
+    font-size: 150px;
+    padding-left: 115px;
+    max-width: 400px;
+    margin-right: 338px;
+}
+
+.hero__info {
+    font-family: "Istok Web", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+
+    padding-left: 122px;
+    max-width: 290px;
+    margin-top: 178px;
+    margin-bottom: 231px;
+}
+
+
+.phone{
+    display: flex;
+    justify-content: flex-end;
+    align-content: flex-end;
+
+    height: 1085px;
+    width: auto;
+    margin-right: 75px;
+}
+
+
+/* (секция 1) main с пластинкой */
+.section__1 {
+    background-color: #D53005;
+}
+
+
+
+.container__section {
+    display: flex;
+    flex-direction: column;
+    gap: 88px;
+    margin-top: 267px;
+    margin-left: 122px;
+}
+
+.Music__up {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Karla", sans-serif;
+    padding-top: 83px;
+    margin-left: 122px;
+}
+
+.lut__box{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.btn {
+    font-weight: 400;
+    font-size: 40px;
+    font-family: "Karla", sans-serif;
+    width: 382px;
+    height: 83px;
+    color: white;
+    box-shadow: -4px -4px 30px 0 rgba(255, 255, 255, 0.1), 4px 4px 4px 0 rgba(0, 0, 0, 0.5);
+    background: radial-gradient(2086.98% 134.85% at 1.57% 7.83%, #b13e18 0%, #f3501a 100%);
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.btn:hover{
+    color: rgb(209, 170, 41);
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+.plastin {
+    width: 1000px;
+    max-height: auto;
+    margin-top: 51px;
+    margin-bottom: 178.5px;
+}
+
+/* (секция 2) main About */
+.section__2 {
+    background: linear-gradient(180deg, #d53005 0%, #000 6.04%);
+}
+
+.About__up {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Karla", sans-serif;
+    padding-top: 83px;
+    margin-left: 122px;
+}
+
+.p__box{
+    display: flex;
+    justify-content: center;
+    margin-top: 358px;
+}
+
+.info__About__up {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Karla", sans-serif;
+    margin-bottom: 476px;
+}
+
+/* (секция 3) main store */
+.section__3 {
+    background: #d53005;
+}
+
+
+.Store__up {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Karla", sans-serif;
+    padding-top: 83px;
+    margin-left: 122px;
+}
+
+.vse {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.btn__download {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    
+
+}
+
+.save{
+    margin-left: 110px;
+    margin-top: 136px;
+    font-family: "Montserrat" sans-serif;
+}
+
+.download__container{
+    border-radius: 30px;
+    width: 240px;
+    height: 60px;
+    box-shadow: -4px -4px 4px 0 rgba(255, 255, 255, 0.1), 4px 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background: rgba(2, 2, 2, 0.9);
+
+}
+
+.download__container2{
+    margin-top: 48px;
+    margin-bottom: 135px;
+
+    border: 1px solid rgba(0, 0, 0, 0.7);
+    border-radius: 30px;
+    width: 240px;
+    height: 60px;
+    box-shadow: -4px -4px 4px 0 rgba(255, 255, 255, 0.1), 4px 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background: #E3E3E3;
+    
+}
+
+.download {
+
+    font-weight: 400;
+    font-size: 20px;
+    color: #fff;
+}
+
+.download2 {
+    
+    font-weight: 400;
+    font-size: 20px;
+    color: black;
+}
+
+.download__container:hover{
+    font-weight: 600;
+    opacity: 0.8;
+
+}
+
+.download__container2:hover{
+    font-weight: 600;
+    opacity: 0.8;
+    
+}
+
+.info__text {
+    font-family: "Montserrat", sans-serif;
+    z-index: 10;
+}
+
+.store {
+    font-weight: 600;
+    font-size: 21px;
+}
+
+.store__info {
+    font-weight: 400;
+    font-size: 18px;
+    
+}
+
+.new__version{
+    font-weight: 400;
+    font-size: 18px;
+    color: rgba(4, 4, 4, 0.8);
+    text-decoration: underline;
+}
+
+.text__text{
+    margin-left: 19px;
+
+    max-width: 431px;
+}
+
+.noutbook{
+    width: 1168px;
+    max-height: auto;
+    margin-bottom: 170px;
+}
+
+/* footer */
+
+.footer {
+    background: linear-gradient(180deg, #d53005 0%, #000 4.01%);
+}
+
+
+.footer_list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-left: 452px;
+    padding-right: 62px;
+    padding-top: 120px;
+    padding-bottom: 76px;
+    gap: 147px;
+}
+
+.ul__spisok {
+    line-height: 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.center:hover{
+    color: rgb(209, 170, 41);
+    font-weight: 500;
+    transition: opacity 0.4s;
+}
+
+.center__up {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.center {
+    font-weight: 400;
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+.footer__logo{
+    margin-left: 110px;
+    width: 138px;
+    height: 100px;
+}
+
+.text__under {
+    margin-left: 106px;
+    padding-bottom: 74px;
+}
+
+.ul__under {
+    display: flex;
+    justify-content: flex-start;
+    gap: 99px;
+}
+
+
+.center__under:hover{
+    color: rgb(209, 170, 41);
+    font-weight: 400;
+    transition: opacity 0.4s;
+}
